@@ -1,4 +1,4 @@
-CPSC 3550 Foundations of AI
+CPSC 3520 Artificial Intelligence
 ===========================
 
 About Me
