@@ -12,6 +12,7 @@ Required Resources
 ------------------
 
 - [Course Lecture Notes (Free)](https://jncraton.github.io/artificial-intelligence-cpsc3520/lectures){target=_blank}
+- [ Introduction to Artificial Intelligence. Nikhil Sharma, Josh Hug, Jacky Liang, and Henry Zhu (free)](https://inst.eecs.berkeley.edu/~cs188/textbook/){target=_blank}
 
 Optional Resources
 ------------------
