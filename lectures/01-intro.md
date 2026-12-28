@@ -75,3 +75,12 @@ What is AI?
 > A computer would deserve to be called intelligent if it could deceive a human into believing that it was human. 
 >
 > -Alan Turing (1950)
+
+---
+
+> Who can produce a single thought,  
+> Knowing that we are not able to think a thing  
+> About ourselves,  
+> By ourselves  
+>
+> - Guido de Bres (1561)
